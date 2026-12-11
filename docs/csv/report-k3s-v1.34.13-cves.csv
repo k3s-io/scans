@@ -1,4 +1,5 @@
 image,release,package_name,package_version,type,vulnerability_id,severity,url,target,patched_version,mirrored,status,justification
+rancher/k3s:v1.34.13-k3s1,k3s/v1.34.13,github.com/klauspost/compress,v1.20.0,gobinary,CVE-2026-116591,HIGH,https://avd.aquasec.com/nvd/cve-2026-116591,bin/k3s,1.20.2,false,affected,
 rancher/k3s:v1.34.13-k3s1,k3s/v1.34.13,github.com/pion/dtls/v3,v3.1.2,gobinary,CVE-2026-135388,CRITICAL,https://avd.aquasec.com/nvd/cve-2026-135388,bin/k3s,3.1.13,false,affected,
 rancher/k3s:v1.34.13-k3s1,k3s/v1.34.13,github.com/pion/dtls/v3,v3.1.2,gobinary,CVE-2026-135389,CRITICAL,https://avd.aquasec.com/nvd/cve-2026-135389,bin/k3s,3.1.14,false,affected,
 rancher/k3s:v1.34.13-k3s1,k3s/v1.34.13,github.com/pion/dtls/v3,v3.1.2,gobinary,CVE-2026-135390,HIGH,https://avd.aquasec.com/nvd/cve-2026-135390,bin/k3s,3.1.14,false,affected,
@@ -33,6 +34,7 @@ rancher/klipper-lb:v0.4.17,k3s/v1.34.13,musl-utils,1.2.5-r23,alpine,CVE-2026-107
 rancher/klipper-lb:v0.4.17,k3s/v1.34.13,busybox,1.37.0-r30,alpine,CVE-2026-140044,HIGH,https://avd.aquasec.com/nvd/cve-2026-140044,rancher/klipper-lb:v0.4.17 (alpine 3.23.4),1.37.0-r31,false,not_affected,vulnerable_code_not_present
 rancher/klipper-lb:v0.4.17,k3s/v1.34.13,busybox-binsh,1.37.0-r30,alpine,CVE-2026-140044,HIGH,https://avd.aquasec.com/nvd/cve-2026-140044,rancher/klipper-lb:v0.4.17 (alpine 3.23.4),1.37.0-r31,false,not_affected,vulnerable_code_not_present
 rancher/local-path-provisioner:v0.0.37,k3s/v1.34.13,stdlib,v1.26.5,gobinary,CVE-2026-111943,HIGH,https://avd.aquasec.com/nvd/cve-2026-111943,usr/bin/local-path-provisioner,"1.26.10, 1.27.3",false,affected,
+rancher/local-path-provisioner:v0.0.37,k3s/v1.34.13,github.com/klauspost/compress,v1.17.11,gobinary,CVE-2026-116591,HIGH,https://avd.aquasec.com/nvd/cve-2026-116591,usr/bin/local-path-provisioner,1.20.2,false,affected,
 rancher/local-path-provisioner:v0.0.37,k3s/v1.34.13,stdlib,v1.26.5,gobinary,CVE-2026-33818,HIGH,https://avd.aquasec.com/nvd/cve-2026-33818,usr/bin/local-path-provisioner,"1.25.13, 1.26.6, 1.27.0-rc.3",false,affected,
 rancher/local-path-provisioner:v0.0.37,k3s/v1.34.13,golang.org/x/net,v0.56.0,gobinary,CVE-2026-39821,HIGH,https://avd.aquasec.com/nvd/cve-2026-39821,usr/bin/local-path-provisioner,0.57.0,false,affected,
 rancher/local-path-provisioner:v0.0.37,k3s/v1.34.13,stdlib,v1.26.5,gobinary,CVE-2026-39821,HIGH,https://avd.aquasec.com/nvd/cve-2026-39821,usr/bin/local-path-provisioner,"1.25.13, 1.26.6, 1.27.0-rc.3",false,affected,
