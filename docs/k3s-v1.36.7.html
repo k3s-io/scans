@@ -58,6 +58,7 @@ severities).</li>
 <div class="search-box">
 <p><b>Search:</b> <input type="text" id="searchBar" maxlength="64" placeholder="Search for any table field"></p>
 <label class="vexed-toggle"><input type="checkbox" id="toggleVexed"><span class="vexed-switch"></span><span class="vexed-text">Hide VEXed (not affected) CVEs</span></label>
+<label class="vexed-toggle"><input type="checkbox" id="toggleFixed"><span class="vexed-switch"></span><span class="vexed-text">Only CVEs with a fixed image</span></label>
 <p style="display:none;" id="search_count"></p>
 </div>
 
@@ -69,11 +70,11 @@ severities).</li>
 <th>Release</th>
 <th>Binary/Package</th>
 <th>Dependency</th>
-<th>Patched version</th>
+<th>Fixed in newer release</th>
 <th>Vulnerability ID (CVE)</th>
 <th>Severity</th>
 <th>Status</th>
-<th>Justification (for status not affected)</th>
+<th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
 </tr>
 <tr class="issue">
@@ -81,7 +82,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td>3.1.13</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html#img-rancher-k3s-v1-36-8-rc3-k3s1">rancher/k3s:v1.36.8-rc3-k3s1</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html#img-rancher-k3s-v1-37-4-rc3-k3s1">rancher/k3s:v1.37.4-rc3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-135388.html">CVE-2026-135388</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -93,7 +94,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td>3.1.14</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html#img-rancher-k3s-v1-36-8-rc3-k3s1">rancher/k3s:v1.36.8-rc3-k3s1</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html#img-rancher-k3s-v1-37-4-rc3-k3s1">rancher/k3s:v1.37.4-rc3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-135389.html">CVE-2026-135389</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -105,7 +106,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td>3.1.14</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html#img-rancher-k3s-v1-36-8-rc3-k3s1">rancher/k3s:v1.36.8-rc3-k3s1</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html#img-rancher-k3s-v1-37-4-rc3-k3s1">rancher/k3s:v1.37.4-rc3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-135390.html">CVE-2026-135390</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -117,7 +118,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td>3.1.13</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html#img-rancher-k3s-v1-36-8-rc3-k3s1">rancher/k3s:v1.36.8-rc3-k3s1</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html#img-rancher-k3s-v1-37-4-rc3-k3s1">rancher/k3s:v1.37.4-rc3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-135392.html">CVE-2026-135392</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -129,7 +130,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
-<td>29.3.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-33997.html">CVE-2026-33997</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -141,7 +142,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
-<td>25.0.19-0.20260930191804-250d0dd1b699</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-92542.html">CVE-2026-92542</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -153,7 +154,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/containerd-shim-runc-v2</td>
 <td>github.com/containerd/containerd/v2@v2.3.7-k3s1.36+dirty</td>
-<td>2.2.10, 2.3.7, 2.4.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html#img-rancher-k3s-v1-36-8-rc3-k3s1">rancher/k3s:v1.36.8-rc3-k3s1</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html#img-rancher-k3s-v1-37-4-rc3-k3s1">rancher/k3s:v1.37.4-rc3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-95839.html">CVE-2026-95839</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -165,7 +166,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.10, 1.27.3</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -177,7 +178,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>github.com/klauspost/compress@v1.17.11</td>
-<td>1.20.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -189,7 +190,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -201,7 +202,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -213,7 +214,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -225,7 +226,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -237,7 +238,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -249,7 +250,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -261,7 +262,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>github.com/klauspost/compress@v1.17.11</td>
-<td>1.18.7</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-63209.html">CVE-2026-63209</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -273,7 +274,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -285,7 +286,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -297,7 +298,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -309,7 +310,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -321,7 +322,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -333,7 +334,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -345,7 +346,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -357,7 +358,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html">rancher/local-path-provisioner:v0.0.38</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -369,7 +370,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39828.html">CVE-2026-39828</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -381,7 +382,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39829.html">CVE-2026-39829</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -393,7 +394,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39830.html">CVE-2026-39830</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -405,7 +406,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39831.html">CVE-2026-39831</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -417,7 +418,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39832.html">CVE-2026-39832</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -429,7 +430,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39835.html">CVE-2026-39835</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -465,7 +466,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-42508.html">CVE-2026-42508</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -477,7 +478,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46595.html">CVE-2026-46595</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -489,7 +490,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46597.html">CVE-2026-46597</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -501,7 +502,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -513,7 +514,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>busybox</td>
 <td>busybox@1.37.0-r31</td>
-<td>1.37.0-r32</td>
+<td></td>
 <td><a href="cve-CVE-2026-140044.html">CVE-2026-140044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -525,7 +526,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>busybox-binsh</td>
 <td>busybox-binsh@1.37.0-r31</td>
-<td>1.37.0-r32</td>
+<td></td>
 <td><a href="cve-CVE-2026-140044.html">CVE-2026-140044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -537,7 +538,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>busybox</td>
 <td>busybox@1.37.0-r31</td>
-<td>1.37.0-r32</td>
+<td></td>
 <td><a href="cve-CVE-2026-140044.html">CVE-2026-140044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -549,7 +550,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>busybox-binsh</td>
 <td>busybox-binsh@1.37.0-r31</td>
-<td>1.37.0-r32</td>
+<td></td>
 <td><a href="cve-CVE-2026-140044.html">CVE-2026-140044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -561,7 +562,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.6, 1.27.0-rc.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -573,7 +574,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>golang.org/x/text@v0.39.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -585,7 +586,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-56858.html">CVE-2026-56858</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -597,7 +598,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -609,7 +610,7 @@ severities).</li>
 <td>K3s v1.36.7</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
