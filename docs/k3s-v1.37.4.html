@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>K3s v1.37.4-rc3 - CVE Scans - 2026-12-16</h1>
+<h1>K3s v1.37.4 - CVE Scans - 2026-12-17</h1>
 
 
 <section class="callout callout-collapsible">
@@ -51,6 +51,7 @@ changed, either decreased or increased, will have the distinctive tag '*' close
 to its severity.</li>
 <li>Only critical and high severity CVEs are displayed (internally we track all
 severities).</li>
+<li><strong>FIXED IN NEWER RELEASE:</strong> This feature is still under development and might be inaccurate.</li>
 </ul>
 </div>
 </section>
@@ -78,8 +79,8 @@ severities).</li>
 <th>Type (language or OS)</th>
 </tr>
 <tr class="issue">
-<td>rancher/k3s:v1.37.4-rc3-k3s1</td>
-<td>K3s v1.37.4-rc3</td>
+<td>rancher/k3s:v1.37.4-k3s1</td>
+<td>K3s v1.37.4</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
@@ -90,8 +91,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>rancher/k3s:v1.37.4-rc3-k3s1</td>
-<td>K3s v1.37.4-rc3</td>
+<td>rancher/k3s:v1.37.4-k3s1</td>
+<td>K3s v1.37.4</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
@@ -101,9 +102,57 @@ severities).</li>
 <td></td>
 <td>gobinary</td>
 </tr>
+<tr class="issue">
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.37.4</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r32</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.37.4</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r32</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/klipper-lb:v0.4.18</td>
+<td>K3s v1.37.4</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r31</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/klipper-lb:v0.4.18</td>
+<td>K3s v1.37.4</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r31</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.37.4-rc3-k3s1</td>
-<td>K3s v1.37.4-rc3</td>
+<td>rancher/k3s:v1.37.4-k3s1</td>
+<td>K3s v1.37.4</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td></td>
@@ -114,8 +163,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.37.4-rc3-k3s1</td>
-<td>K3s v1.37.4-rc3</td>
+<td>rancher/k3s:v1.37.4-k3s1</td>
+<td>K3s v1.37.4</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td></td>
@@ -126,8 +175,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.37.4-rc3-k3s1</td>
-<td>K3s v1.37.4-rc3</td>
+<td>rancher/k3s:v1.37.4-k3s1</td>
+<td>K3s v1.37.4</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.54.0</td>
 <td></td>
@@ -138,8 +187,32 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.37.4</td>
+<td>home/klipper-helm/.local/share/helm/plugins/helm-mapkubeapis/bin/mapkubeapis</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.37.4</td>
+<td>home/klipper-helm/.local/share/helm/plugins/helm-mapkubeapis/bin/mapkubeapis</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/klipper-lb:v0.4.18</td>
-<td>K3s v1.37.4-rc3</td>
+<td>K3s v1.37.4</td>
 <td>busybox</td>
 <td>busybox@1.37.0-r31</td>
 <td></td>
@@ -151,7 +224,7 @@ severities).</li>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/klipper-lb:v0.4.18</td>
-<td>K3s v1.37.4-rc3</td>
+<td>K3s v1.37.4</td>
 <td>busybox-binsh</td>
 <td>busybox-binsh@1.37.0-r31</td>
 <td></td>
@@ -163,7 +236,7 @@ severities).</li>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/local-path-provisioner:v0.0.38</td>
-<td>K3s v1.37.4-rc3</td>
+<td>K3s v1.37.4</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.27.4</td>
 <td></td>
@@ -175,7 +248,7 @@ severities).</li>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/local-path-provisioner:v0.0.38</td>
-<td>K3s v1.37.4-rc3</td>
+<td>K3s v1.37.4</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.27.4</td>
 <td></td>

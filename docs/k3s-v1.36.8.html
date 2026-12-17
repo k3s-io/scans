@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>K3s v1.35.12-rc3 - CVE Scans - 2026-12-16</h1>
+<h1>K3s v1.36.8 - CVE Scans - 2026-12-17</h1>
 
 
 <section class="callout callout-collapsible">
@@ -51,6 +51,7 @@ changed, either decreased or increased, will have the distinctive tag '*' close
 to its severity.</li>
 <li>Only critical and high severity CVEs are displayed (internally we track all
 severities).</li>
+<li><strong>FIXED IN NEWER RELEASE:</strong> This feature is still under development and might be inaccurate.</li>
 </ul>
 </div>
 </section>
@@ -58,7 +59,7 @@ severities).</li>
 <div class="search-box">
 <p><b>Search:</b> <input type="text" id="searchBar" maxlength="64" placeholder="Search for any table field"></p>
 <label class="vexed-toggle"><input type="checkbox" id="toggleVexed"><span class="vexed-switch"></span><span class="vexed-text">Hide VEXed (not affected) CVEs</span></label>
-<label class="vexed-toggle"><input type="checkbox" id="toggleFixed"><span class="vexed-switch"></span><span class="vexed-text">Only CVEs with a fixed image</span></label>
+
 <p style="display:none;" id="search_count"></p>
 </div>
 
@@ -78,8 +79,8 @@ severities).</li>
 <th>Type (language or OS)</th>
 </tr>
 <tr class="issue">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
@@ -90,32 +91,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
-<td>bin/containerd-shim-runc-v2</td>
-<td>google.golang.org/grpc@v1.78.0</td>
-<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.7.html">v1.36.7</a>:</strong> <a href="./k3s-v1.36.7.html#img-rancher-k3s-v1-36-7-k3s1">rancher/k3s:v1.36.7-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.3.html">v1.37.3</a>:</strong> <a href="./k3s-v1.37.3.html#img-rancher-k3s-v1-37-3-k3s1">rancher/k3s:v1.37.3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
-<td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
-<td>bin/containerd-shim-runc-v2</td>
-<td>google.golang.org/grpc@v1.78.0</td>
-<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.7.html">v1.36.7</a>:</strong> <a href="./k3s-v1.36.7.html#img-rancher-k3s-v1-36-7-k3s1">rancher/k3s:v1.36.7-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.3.html">v1.37.3</a>:</strong> <a href="./k3s-v1.37.3.html#img-rancher-k3s-v1-37-3-k3s1">rancher/k3s:v1.37.3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
-<td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
@@ -126,44 +103,56 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
-<td>bin/containerd-shim-runc-v2</td>
-<td>github.com/containerd/containerd/v2@v2.2.10-k3s1+dirty</td>
-<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.8-rc3.html">v1.36.8-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.36.8-rc3.html#img-rancher-k3s-v1-36-8-rc3-k3s1">rancher/k3s:v1.36.8-rc3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.4-rc3.html">v1.37.4-rc3 (upcoming)</a>:</strong> <a href="./k3s-v1.37.4-rc3.html#img-rancher-k3s-v1-37-4-rc3-k3s1">rancher/k3s:v1.37.4-rc3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
-<td><a href="cve-CVE-2026-95839.html">CVE-2026-95839</a></td>
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.36.8</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r32</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
-<td>gobinary</td>
+<td>alpine</td>
 </tr>
 <tr class="issue">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
-<td>bin/containerd-shim-runc-v2</td>
-<td>google.golang.org/grpc@v1.78.0</td>
-<td><div class="fix fix-available"><strong>K3s <a href="./k3s-v1.36.7.html">v1.36.7</a>:</strong> <a href="./k3s-v1.36.7.html#img-rancher-k3s-v1-36-7-k3s1">rancher/k3s:v1.36.7-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>K3s <a href="./k3s-v1.37.3.html">v1.37.3</a>:</strong> <a href="./k3s-v1.37.3.html#img-rancher-k3s-v1-37-3-k3s1">rancher/k3s:v1.37.3-k3s1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
-<td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.36.8</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r32</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
-<td>gobinary</td>
+<td>alpine</td>
 </tr>
-<tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
-<td>bin/containerd-shim-runc-v2</td>
-<td>google.golang.org/grpc@v1.78.0</td>
+<tr class="issue">
+<td>rancher/klipper-lb:v0.4.18</td>
+<td>K3s v1.36.8</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r31</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
 <td></td>
-<td><a href="cve-CVE-2026-33186.html">CVE-2026-33186</a></td>
-<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not present</td>
-<td>gobinary</td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/klipper-lb:v0.4.18</td>
+<td>K3s v1.36.8</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r31</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -174,8 +163,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -186,8 +175,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -198,8 +187,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -210,8 +199,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -222,8 +211,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -234,8 +223,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td></td>
@@ -246,8 +235,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
 <td></td>
@@ -258,8 +247,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -270,8 +259,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -282,8 +271,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -294,8 +283,8 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/k3s:v1.35.12-rc3-k3s1</td>
-<td>K3s v1.35.12-rc3</td>
+<td>rancher/k3s:v1.36.8-k3s1</td>
+<td>K3s v1.36.8</td>
 <td>bin/k3s</td>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td></td>
@@ -306,8 +295,32 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.36.8</td>
+<td>home/klipper-helm/.local/share/helm/plugins/helm-mapkubeapis/bin/mapkubeapis</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/klipper-helm:v0.14.2-build20261207</td>
+<td>K3s v1.36.8</td>
+<td>home/klipper-helm/.local/share/helm/plugins/helm-mapkubeapis/bin/mapkubeapis</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/klipper-lb:v0.4.18</td>
-<td>K3s v1.35.12-rc3</td>
+<td>K3s v1.36.8</td>
 <td>busybox</td>
 <td>busybox@1.37.0-r31</td>
 <td></td>
@@ -319,7 +332,7 @@ severities).</li>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/klipper-lb:v0.4.18</td>
-<td>K3s v1.35.12-rc3</td>
+<td>K3s v1.36.8</td>
 <td>busybox-binsh</td>
 <td>busybox-binsh@1.37.0-r31</td>
 <td></td>
@@ -331,7 +344,7 @@ severities).</li>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/local-path-provisioner:v0.0.38</td>
-<td>K3s v1.35.12-rc3</td>
+<td>K3s v1.36.8</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.27.4</td>
 <td></td>
@@ -343,7 +356,7 @@ severities).</li>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/local-path-provisioner:v0.0.38</td>
-<td>K3s v1.35.12-rc3</td>
+<td>K3s v1.36.8</td>
 <td>usr/bin/local-path-provisioner</td>
 <td>stdlib@v1.27.4</td>
 <td></td>
